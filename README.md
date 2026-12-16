@@ -164,4 +164,6 @@ Possible next steps include additional gameplay balancing, improved enemy behavi
 
 ## License
 
-No license has been specified yet. Unless a license is added to this repository, others should not assume they have permission to reuse, modify, or redistribute the code or assets.
+This project is released under an **All Rights Reserved** notice. No permission is granted to copy, modify, distribute, publish, sublicense, or create derivative works from this repository's original contents without prior written permission from the relevant rights holder(s).
+
+See the [`LICENSE`](LICENSE) file for the full notice. Third-party libraries and assets remain subject to their own licenses and terms.
